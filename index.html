@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mi</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f5f5f5;
+        }     
+        header { 
+            padding: 40px 20px 20px; 
+            text-align: center; 
+            background-color: white;
+        }    
+        header h1 {
+            font-size: 2.5em;
+            margin: 0 0 10px 0;
+            color: #333;
+            font-weight: bold;
+        }    
+        header p {
+            font-style: italic;
+            color: #666;
+            font-size: 1.1em;
+            margin: 0;
+        }
+        section { 
+            padding: 40px 20px; 
+            text-align: center; 
+            background-color: white;
+            margin: 0;
+        }   
+        section h2 {
+            font-size: 2em;
+            color: #333;
+            margin: 0 0 20px 0;
+            font-weight: bold;
+        }  
+        section p {
+            font-size: 1.1em;
+            color: #666;
+            margin: 0;
+            max-width: 600px;
+            margin: 0 auto;
+        }  
+        .actividades { 
+            display: flex; 
+            justify-content: center; 
+            gap: 80px; 
+            margin: 40px 0 0 0; 
+            flex-wrap: wrap;
+        } 
+        .actividad {
+            text-align: center;
+        }   
+        .actividad img { 
+            width: 120px; 
+            height: 120px; 
+            border-radius: 15px;
+            margin-bottom: 15px;
+            object-fit: cover;
+        } 
+        .actividad div {
+            font-size: 1.1em;
+            color: #333;
+            font-weight: 500;
+        } 
+        footer { 
+            padding: 40px 20px; 
+            text-align: center; 
+            background-color: #333;
+            color: white;
+        } 
+        footer h3 {
+            font-size: 1.5em;
+            margin: 0 0 30px 0;
+            color: white;
+        }
+        .redes {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .red-social {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background-color: #444;
+            padding: 10px 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: white;
+            transition: background-color 0.3s;
+        }
+        .red-social:hover {
+            background-color: #555;
+        }
+        .red-social img {
+            width: 24px;
+            height: 24px;
+            border-radius: 4px;
+        }
+        .red-social span {
+            font-size: 0.9em;
+        }
+        hr { 
+            margin: 0; 
+            border: none;
+            height: 1px;
+            background-color: #ddd;
+        }
+        @media (max-width: 768px) {
+            .actividades {
+                gap: 40px;
+            }
+            .redes {
+                gap: 20px;
+            }     
+            header h1 {
+                font-size: 2em;
+            }
+            section h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Hugo Iván Lucio Castillo</h1>
+    <p><i>Cada pequeños pasos te acercan a grandes logros</i></p>
+</header>
+<hr>
+<section>
+    <h2>Sobre mí</h2>
+    <p>Me gusta hacer deporte y salir con amigos.</p>
+</section>
+<hr>
+<section>
+    <h2>Lo que me gusta hacer</h2>
+    <div class="actividades">
+        <div class="actividad">
+            <img src="blog/images/logogimnasio.png" alt="Gimnasio" />
+        </div>
+        <div class="actividad">
+            <img src="blog/images/logofiesta.jpg" alt="Fiesta" />
+        </div>
+        <div class="actividad">
+            <img src="blog/images/logoamigos.jpg" alt="Amigos" />
+        </div>
+    </div>
+</section>
+<hr>
+<footer>
+    <h3>Redes Sociales</h3>
+    <div class="redes">
+        <a href="https://instagram.com/hugo.ilc" target="_blank" class="red-social">
+            <img src="blog/images/logoinsta.jpg" alt="Instagram" />
+            <span>Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@hugo.ilc" target="_blank" class="red-social">
+            <img src="blog/images/logotiktok.png" alt="TikTok" />
+            <span>TikTok</span>
+        </a>
+        <a href="mailto:luciohugo744@gmail.com" class="red-social">
+            <span>📧</span>
+            <span>luciohugo744@gmail.com</span>
+        </a>
+    </div>
+</footer>
+</body>
+</html>
+
